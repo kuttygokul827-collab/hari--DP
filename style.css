@@ -1,0 +1,124 @@
+
+/* Basic Reset and Font */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Header and Profile Section */
+.hero-section {
+    background: linear-gradient(135deg, #1f4068, #162447);
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::after {
+    content: '';
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    transform: rotate(45deg);
+    z-index: 0;
+}
+
+.profile-card {
+    position: relative;
+    z-index: 1;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.profile-photo:hover {
+    transform: scale(1.1);
+}
+
+h1 {
+    margin-top: 10px;
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+p {
+    margin: 5px 0 0;
+    font-size: 1.2em;
+}
+
+/* Main Content Sections */
+.portfolio-content {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section {
+    background-color: #fff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.section:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    color: #1f4068;
+    border-bottom: 3px solid #1f4068;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.content-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.record-item, .award-item {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #162447;
+}
+
+h3 {
+    margin-top: 0;
+    color: #162447;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    .section {
+        padding: 20px;
+    }
+}
